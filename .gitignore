@@ -1,0 +1,11 @@
+# 主仓库只做工程编排与文档：子工程以 git submodule 管理
+# 测试环境与截图属于本地产物，不入库
+/test-env/
+/test-evidence/
+
+# 通用忽略
+.DS_Store
+*.log
+*.tmp
+.idea/
+.vscode/

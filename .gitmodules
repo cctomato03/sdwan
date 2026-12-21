@@ -1,0 +1,6 @@
+[submodule "sdwan-controller"]
+	path = sdwan-controller
+	url = git@github.com:cctomato03/sdwan-controller.git
+[submodule "sdwan-agent"]
+	path = sdwan-agent
+	url = git@github.com:cctomato03/sdwan-agent.git
