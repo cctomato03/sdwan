@@ -16,9 +16,9 @@ sdwan/                        # 本仓库：工程编排 + 文档
 
 | 目录 | 说明 | 仓库 |
 |---|---|---|
-| `sdwan-controller/` | 控制面：设备库存与项目档案、网络规划、节点审批、证书、策略、会话、审计、多级与高可用 | [cctomato03/sdwan-controller](https://github.com/cctomato03/sdwan-controller) |
+| `sdwan-controller/` | 控制面：设备库存与项目档案、网络规划、节点审批、证书、策略、会话、流量采集、审计、多级与高可用 | [cctomato03/sdwan-controller](https://github.com/cctomato03/sdwan-controller) |
 | `sdwan-agent/` | 数据面：ZTP 入网、心跳与配置同步、Nebula 多实例托管、设备本地管理平台（主机/网络/设备管理） | [cctomato03/sdwan-agent](https://github.com/cctomato03/sdwan-agent) |
-| `docs/` | 构建部署实施文档等项目文档 | 本仓库 |
+| `docs/` | 项目文档（部署、操作手册、验收测试、指标核查、开发手册等） | 本仓库 |
 
 ## 克隆
 
@@ -57,6 +57,14 @@ git commit -m "chore: 更新子模块到最新版本"
 | 文档 | 面向对象 |
 |---|---|
 | [SD-WAN系统构建部署实施文档](./docs/SD-WAN系统构建部署实施文档.md) | 系统实施人员、网络运维工程师 |
+| [SD-WAN系统操作使用手册](./docs/SD-WAN系统操作使用手册.md) | 产品使用者、客户 |
+| [SD-WAN系统功能验收测试手册](./docs/SD-WAN系统功能验收测试手册.md) | 验收人员 |
+| [技术指标核查报告](./docs/技术指标核查报告.md) | 技术负责人、验收方 |
+| [技术指标-测试用例矩阵](./docs/技术指标-测试用例矩阵.md) | 测试人员 |
+| [SD-WAN系统详细测试报告](./docs/SD-WAN系统详细测试报告.md) | 测试人员、验收方 |
+| [开发手册](./docs/开发手册.md) | 二次开发者、维护工程师 |
+
+当前核查发现的交付差距见《技术指标核查报告.md》。严格按《技术指标.txt》验收时，指标 38/40 尚未实现 Agent 侧实际采集与任务执行，指标 10/48 等也有明确边界。历史 `testbed/results/summary.json` 不代表当前工作区的完整回归结果。
 
 ## 快速上手
 

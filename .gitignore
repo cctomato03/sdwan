@@ -1,5 +1,5 @@
 # 主仓库只做工程编排与文档：子工程以 git submodule 管理
-# 测试环境与截图属于本地产物，不入库
+# 测试环境属于本地产物，不入库（docs/screenshots/ 是验收手册正文的一部分，需要入库）
 /test-env/
 /test-evidence/
 
